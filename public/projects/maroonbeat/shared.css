@@ -1,0 +1,114 @@
+/* ===== shared.css ===== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap');
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+:root {
+  --maroon:       #6B1A1A;
+  --maroon-light: #8B2222;
+  --maroon-dark:  #3D0C0C;
+  --red-accent:   #E53935;
+  --bg:           #111111;
+  --surface:      #1A1A1A;
+  --surface2:     #222222;
+  --surface3:     #2A2A2A;
+  --text:         #FFFFFF;
+  --text-muted:   #9E9E9E;
+  --text-dim:     #666666;
+  --border:       #2E2E2E;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  min-height: 100vh;
+  padding-bottom: 80px;
+}
+
+/* ── SIDEBAR ── */
+.sidebar {
+  width: 220px;
+  background: var(--maroon-dark);
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+  position: fixed;
+  height: 100vh;
+  z-index: 100;
+  border-right: 1px solid #2a0a0a;
+}
+
+.logo {
+  display: flex; align-items: center; gap: 10px;
+  padding: 0 6px 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+.logo-img { width:40px; height:40px; border-radius:50%; object-fit:cover; border:2px solid rgba(255,255,255,0.15); flex-shrink:0; }
+.logo-name { font-size:13px; font-weight:900; letter-spacing:1.5px; color:#fff; }
+
+.nav-links { list-style:none; display:flex; flex-direction:column; gap:4px; margin-top:24px; }
+.nav-links li a {
+  display:block; padding:10px 14px; border-radius:8px;
+  color:rgba(255,255,255,0.65); text-decoration:none;
+  font-size:14px; font-weight:600; transition:all 0.2s;
+}
+.nav-links li a:hover,
+.nav-links li a.active { background:rgba(255,255,255,0.08); color:#fff; }
+
+/* ── TOP BAR ── */
+.top-bar {
+  position:fixed; top:0; left:220px; right:0; height:64px;
+  background:rgba(17,17,17,0.93); backdrop-filter:blur(12px);
+  display:flex; align-items:center; justify-content:space-between;
+  padding:0 32px; z-index:99; border-bottom:1px solid var(--border);
+}
+
+.search-container { position:relative; display:flex; align-items:center; }
+.search-icon { position:absolute; left:12px; font-size:14px; opacity:0.5; }
+.search-input {
+  width:260px; padding:9px 9px 9px 36px;
+  background:var(--surface2); border:1.5px solid var(--border);
+  border-radius:20px; color:white;
+  font-family:'Inter',sans-serif; font-size:13px; outline:none; transition:border-color 0.2s;
+}
+.search-input:focus { border-color:var(--maroon-light); }
+.search-input::placeholder { color:#555; }
+
+.top-nav { display:flex; gap:6px; }
+.nav-pill { padding:7px 16px; border-radius:20px; font-size:13px; font-weight:600; text-decoration:none; color:var(--text-muted); transition:all 0.2s; }
+.nav-pill:hover, .nav-pill.active { background:var(--surface2); color:white; }
+
+.top-bar-right { display:flex; align-items:center; gap:12px; }
+
+.btn-login { padding:8px 20px; background:var(--maroon); color:white; border-radius:20px; font-size:13px; font-weight:700; text-decoration:none; transition:background 0.2s; }
+.btn-login:hover { background:var(--maroon-light); }
+
+.user-avatar { display:flex; align-items:center; gap:8px; }
+.user-avatar img { width:32px; height:32px; border-radius:50%; object-fit:cover; border:2px solid var(--maroon-light); }
+.user-avatar span { font-size:13px; font-weight:600; }
+
+.btn-logout { padding:7px 16px; background:transparent; color:var(--text-muted); border:1.5px solid var(--border); border-radius:20px; font-family:'Inter',sans-serif; font-size:12px; font-weight:600; cursor:pointer; transition:all 0.2s; }
+.btn-logout:hover { border-color:#555; color:white; }
+
+/* ── MAIN CONTENT ── */
+.main-content { margin-left:220px; flex:1; }
+.content-wrapper { padding:88px 40px 100px; }
+
+/* ── SECTIONS ── */
+.section { margin-bottom:52px; }
+.section-title {
+  font-size:20px; font-weight:800; color:#fff;
+  margin-bottom:20px; position:relative; display:inline-block;
+}
+.section-title::after {
+  content:''; display:block; height:3px; width:36px;
+  background:var(--red-accent); border-radius:2px; margin-top:5px;
+}
+
+.page-header { margin-bottom:32px; padding-bottom:20px; border-bottom:1px solid var(--border); }
+.page-header h1 { font-size:26px; font-weight:900; }
+.page-header p  { color:var(--text-muted); font-size:14px; margin-top:6px; }

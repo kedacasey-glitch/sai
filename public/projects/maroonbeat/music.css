@@ -1,0 +1,308 @@
+/* ===== music.css — Player & interactive styles (include on every page) ===== */
+
+/* ── PROGRESS BAR ── */
+.progress-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 0 4px;
+}
+
+.progress-wrap span {
+  font-size: 10px;
+  color: var(--text-muted);
+  min-width: 28px;
+}
+
+.progress-bar {
+  flex: 1;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(255,255,255,0.15);
+  outline: none;
+  cursor: pointer;
+}
+
+.progress-bar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--red-accent);
+  cursor: pointer;
+}
+
+/* ── SONG ROW ── */
+.song-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: var(--surface);
+  cursor: pointer;
+  transition: background 0.18s;
+  margin-bottom: 4px;
+}
+
+.song-row:hover { background: var(--surface2); }
+
+.song-row.playing {
+  background: rgba(107,26,26,0.35);
+  border-left: 3px solid var(--red-accent);
+}
+
+.song-row.playing .song-name { color: var(--red-accent); }
+
+.song-num {
+  font-size: 13px;
+  color: var(--text-dim);
+  width: 20px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.song-row.playing .song-num::before { content: '♪'; }
+.song-row.playing .song-num-val     { display: none; }
+
+.song-thumb {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: var(--surface3);
+}
+
+.song-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.song-info { flex: 1; }
+
+.song-name {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 2px;
+  transition: color 0.2s;
+}
+
+.song-artist {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.song-duration {
+  font-size: 12px;
+  color: var(--text-dim);
+  flex-shrink: 0;
+}
+
+/* ── PLAY OVERLAY on album/artist cards ── */
+.play-overlay-wrap {
+  position: relative;
+}
+
+.play-overlay-wrap .play-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s;
+  font-size: 22px;
+}
+
+.play-overlay-wrap:hover .play-overlay { opacity: 1; }
+
+/* album card play overlay (square) */
+.album-play-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.album-play-wrap .play-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s;
+  font-size: 28px;
+  border-radius: 0;
+}
+
+.album-play-wrap:hover .play-overlay { opacity: 1; }
+
+/* ── SEARCH RESULTS DROPDOWN ── */
+.search-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  width: 320px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+  z-index: 200;
+  overflow: hidden;
+  display: none;
+}
+
+.search-dropdown.open { display: block; }
+
+.search-result-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.search-result-item:hover { background: var(--surface2); }
+
+.search-result-item img {
+  width: 36px;
+  height: 36px;
+  border-radius: 5px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.search-result-item .sr-info p { font-size: 13px; font-weight: 600; }
+.search-result-item .sr-info span { font-size: 11px; color: var(--text-muted); }
+
+.search-no-results {
+  padding: 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+/* ── MODAL OVERLAY (album/playlist detail) ── */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s;
+}
+
+.modal-overlay.open {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.modal-box {
+  background: var(--surface);
+  border-radius: 16px;
+  width: 520px;
+  max-width: 94vw;
+  max-height: 85vh;
+  overflow-y: auto;
+  position: relative;
+  transform: translateY(20px);
+  transition: transform 0.25s;
+}
+
+.modal-overlay.open .modal-box { transform: translateY(0); }
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 24px 16px;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: var(--surface);
+  z-index: 1;
+}
+
+.modal-header-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.modal-header-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  flex-shrink: 0;
+}
+
+.modal-header-info h2 { font-size: 20px; font-weight: 800; }
+.modal-header-info p  { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+
+.modal-play-all {
+  margin-left: auto;
+  padding: 8px 18px;
+  background: var(--maroon);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+
+.modal-play-all:hover { background: var(--maroon-light); }
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 20px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.modal-close:hover { color: white; }
+
+.modal-songs { padding: 12px 16px 20px; }
+
+.modal-search {
+  width: 100%;
+  padding: 9px 14px;
+  background: var(--surface2);
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  outline: none;
+  margin-bottom: 12px;
+  transition: border-color 0.2s;
+}
+
+.modal-search:focus { border-color: var(--maroon-light); }
+.modal-search::placeholder { color: #555; }

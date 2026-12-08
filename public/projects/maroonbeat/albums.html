@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MaroonBeat – Albums</title>
+  <link rel="stylesheet" href="shared.css"/>
+  <link rel="stylesheet" href="albums.css"/>
+  <link rel="stylesheet" href="player.css"/>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">
+      <img src="logo.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+      <h3 class="logo-name">MAROON BEAT</h3>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="albums.html" class="active">Albums</a></li>
+      <li><a href="playlist.html">Playlist</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </aside>
+
+  <main class="main-content">
+    <header class="top-bar">
+      <div class="search-container">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="albumSearch" placeholder="Search albums..." class="search-input"/>
+      </div>
+      <nav class="top-nav">
+        <a href="index.html" class="nav-pill">Home</a>
+        <a href="albums.html" class="nav-pill active">Albums</a>
+        <a href="playlist.html" class="nav-pill">Playlist</a>
+        <a href="about.html" class="nav-pill">About</a>
+      </nav>
+      <div class="top-bar-right">
+        <a href="login.html" class="btn-login" id="loginBtn">Log In</a>
+        <div class="user-avatar" id="userAvatar" style="display:none;">
+          <img src="prof.jpeg" alt="Profile" onerror="this.src='logo.jpg'">
+          <span id="userName">User</span>
+        </div>
+        <button class="btn-logout" id="logoutBtn" style="display:none;" onclick="logout()">Log Out</button>
+      </div>
+    </header>
+
+    <div class="content-wrapper">
+      <div class="page-header">
+        <h1>Albums</h1>
+        <p>Browse and play full albums</p>
+      </div>
+      <div class="album-grid" id="albumGrid"></div>
+
+      <h2 class="section-title" style="margin-top:48px">Suggested Albums</h2>
+      <div class="album-grid" id="suggestedGrid"></div>
+    </div>
+  </main>
+
+  <!-- ALBUM MODAL -->
+  <div id="modal" class="modal-overlay" onclick="closeModal(event)" style="display:none;">
+    <div class="modal-box">
+      <div class="modal-header" id="modalHeader"></div>
+      <input type="text" class="modal-search" id="modalSearch" placeholder="🔍 Search in album..." oninput="filterModal()">
+      <div class="modal-song-list" id="modalSongList"></div>
+    </div>
+  </div>
+
+  <script src="player.js"></script>
+  <script src="albums.js"></script>
+</body>
+</html>

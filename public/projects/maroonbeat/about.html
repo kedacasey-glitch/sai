@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MaroonBeat – About</title>
+  <link rel="stylesheet" href="shared.css" />
+  <link rel="stylesheet" href="about.css" />
+  <link rel="stylesheet" href="player.css"/>
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="logo">
+      <img src="logo.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+      <h3 class="logo-name">MAROON BEAT</h3>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="playlist.html">Playlist</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+    </ul>
+    <div class="sidebar-player">
+      <img src="dom.jpg" alt="Now Playing" onerror="this.src='logo.jpg'">
+      <div class="player-info">
+        <h4>Baby Doll</h4>
+        <p>Dominic Fike</p>
+      </div>
+      <div class="player-controls">
+        <button>⏮</button>
+        <button class="play-btn">▶</button>
+        <button>⏭</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+    <header class="top-bar">
+      <div class="search-container">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Search for music..." class="search-input" />
+      </div>
+      <nav class="top-nav">
+        <a href="index.html" class="nav-pill">Home</a>
+        <a href="playlist.html" class="nav-pill">Playlist</a>
+        <a href="about.html" class="nav-pill active">About</a>
+      </nav>
+      <div class="top-bar-right">
+        <a href="login.html" class="btn-login" id="loginBtn">Log In</a>
+        <div class="user-avatar" id="userAvatar" style="display:none;">
+          <img src="prof.jpeg" alt="Profile" onerror="this.src='logo.jpg'">
+          <span id="userName">User</span>
+        </div>
+        <button class="btn-logout" id="logoutBtn" style="display:none;" onclick="logout()">Log Out</button>
+      </div>
+    </header>
+
+    <div class="content-wrapper">
+      <div class="page-header">
+        <h1>About MaroonBeat</h1>
+        <p>Your music streaming platform</p>
+      </div>
+
+      <!-- ABOUT BLOCK -->
+      <section class="section about-hero">
+        <div class="about-logo-wrap">
+          <img src="logo.jpg" alt="MaroonBeat" class="about-logo" onerror="this.style.display='none'">
+        </div>
+        <div class="about-text">
+          <h2 class="section-title">What is MaroonBeat?</h2>
+          <p>MaroonBeat is a music streaming platform built for real music lovers. Discover trending artists, explore curated playlists, and enjoy your favorite tracks — all in one beautiful, dark-themed space.</p>
+          <p>Built as a school final project with passion for music and design.</p>
+        </div>
+      </section>
+
+      <!-- FOOTER LINKS -->
+      <section class="section">
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Jobs</a></li>
+              <li><a href="#">For the Record</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Communities</h4>
+            <ul>
+              <li><a href="#">For Artists</a></li>
+              <li><a href="#">Developers</a></li>
+              <li><a href="#">Advertising</a></li>
+              <li><a href="#">Investors</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Useful Links</h4>
+            <ul>
+              <li><a href="#">Support</a></li>
+              <li><a href="#">Free Mobile App</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOCIAL -->
+      <div class="social-row">
+        <a href="#" class="social-icon">IG</a>
+        <a href="#" class="social-icon">TW</a>
+        <a href="#" class="social-icon">FB</a>
+      </div>
+
+      <hr class="footer-hr">
+      <p class="copyright">© 2026 MAROON BEAT</p>
+    </div>
+  </main>
+
+  <script src="player.js"></script>
+  <script src="about.js"></script>
+</body>
+</html>

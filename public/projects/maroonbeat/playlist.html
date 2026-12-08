@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MaroonBeat – Playlist</title>
+  <link rel="stylesheet" href="shared.css"/>
+  <link rel="stylesheet" href="playlist.css"/>
+  <link rel="stylesheet" href="player.css"/>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">
+      <img src="logo.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+      <h3 class="logo-name">MAROON BEAT</h3>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="albums.html">Albums</a></li>
+      <li><a href="playlist.html" class="active">Playlist</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </aside>
+
+  <main class="main-content">
+    <header class="top-bar">
+      <div class="search-container">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="plSearch" placeholder="Search playlists..." class="search-input"/>
+      </div>
+      <nav class="top-nav">
+        <a href="index.html" class="nav-pill">Home</a>
+        <a href="albums.html" class="nav-pill">Albums</a>
+        <a href="playlist.html" class="nav-pill active">Playlist</a>
+        <a href="about.html" class="nav-pill">About</a>
+      </nav>
+      <div class="top-bar-right">
+        <a href="login.html" class="btn-login" id="loginBtn">Log In</a>
+        <div class="user-avatar" id="userAvatar" style="display:none;">
+          <img src="prof.jpeg" alt="Profile" onerror="this.src='logo.jpg'">
+          <span id="userName">User</span>
+        </div>
+        <button class="btn-logout" id="logoutBtn" style="display:none;" onclick="logout()">Log Out</button>
+      </div>
+    </header>
+
+    <div class="content-wrapper">
+
+      <!-- GRID VIEW -->
+      <div id="gridView">
+        <div class="page-header">
+          <h1>My Playlists</h1>
+          <p>Click a playlist to view and play its songs</p>
+        </div>
+        <div class="playlist-grid" id="playlistGrid"></div>
+      </div>
+
+      <!-- DETAIL VIEW -->
+      <div id="detailView" style="display:none;">
+        <div class="detail-header">
+          <button class="back-btn" onclick="showGrid()">← Back</button>
+          <div class="detail-cover" id="detailCover"></div>
+          <div class="detail-info">
+            <h1 id="detailName"></h1>
+            <p id="detailCount"></p>
+            <button class="play-all-btn" onclick="playAllDetail()">▶ Play All</button>
+          </div>
+        </div>
+        <input type="text" class="modal-search" id="detailSearch" placeholder="🔍 Search in playlist..." oninput="filterDetail()">
+        <div class="song-list" id="detailSongList"></div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="player.js"></script>
+  <script src="playlist.js"></script>
+</body>
+</html>
