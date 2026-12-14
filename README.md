@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Personal Portfolio Website
+
+A personal portfolio website showcasing my background, education, technical skills, and academic and web development projects. Built as part of my ADV101 course.
+
+## Live Website
+
+https://sai-umber-eight.vercel.app/
+
+## Built With
+
+- Next.js
+- React
+- JavaScript
+- Tailwind CSS
+- HTML
+- CSS
+
+## Website Pages
+
+- **Home** – Introduction and portfolio overview.
+- **About** – Personal background, education, and career goals.
+- **Projects** – Showcases my academic and web development projects.
+- **Skills** – Technical skills and downloadable resume.
+- **Contact** – Contact information and interactive contact form.
+
+## Features
+
+- Responsive design for desktop and mobile devices.
+- Mobile navigation menu.
+- Project category filtering.
+- Interactive contact form with validation and feedback.
+- Downloadable resume.
+- Reusable React components.
+- Navigation between multiple pages.
+
+## Featured Projects
+
+1. **MaroonBeat Music Website** – A music-themed website project.
+2. **Number Guesser** – A number guessing game developed using Java.
+3. **Personal Portfolio Website** – My personal website built with Next.js and Tailwind CSS.
 
 ## Getting Started
 
-First, run the development server:
+To run this project locally:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1. Clone the repository:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+   `git clone https://github.com/kedacasey-glitch/sai.git`
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+2. Open the project folder:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+   `cd sai`
 
-## Learn More
+3. Install dependencies:
 
-To learn more about Next.js, take a look at the following resources:
+   `npm install`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+4. Start the development server:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+   `npm run dev`
 
-## Deploy on Vercel
+5. Open http://localhost:3000 in your browser.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Contact
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Email:** kedacasey@gmail.com
+
+**GitHub:** https://github.com/kedacasey-glitch
+
+## Deployment
+
+This portfolio is deployed using Vercel.
+
