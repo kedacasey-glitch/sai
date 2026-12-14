@@ -73,17 +73,17 @@ This portfolio is deployed using Vercel.
 ## Screenshots
 
 ### Home Page
-![Home Page](screenshots/homepage.png)
+![Home Page](screenshots/homepage.png.png)
 
 ### About Page
-![About Page](screenshots/about.png)
+![About Page](screenshots/about.png.png)
 
 ### Projects Page
-![Projects Page](screenshots/projects.png)
+![Projects Page](screenshots/projects.png.png)
 
 ### Skills and Resume Page
-![Skills Page](screenshots/skills.png)
+![Skills Page](screenshots/skills.png.png)
 
 ### Contact Page
-![Contact Page](screenshots/contact.png)
+![Contact Page](screenshots/contact.png.png)
 
