@@ -4,6 +4,7 @@
 import { useMemo, useState } from "react";
 import SectionHeading from "../../components/SectionHeading";
 import projects from "../../data/projects";
+import ProjectCard from "../../components/ProjectCard";
 
 const projects = [
   {
