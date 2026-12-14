@@ -1,3 +1,4 @@
+
 const projects = [
   {
     title: "MaroonBeat Music Website",
@@ -24,6 +25,10 @@ const projects = [
     technologies: ["Java"],
     category: "Programming",
     links: [
+      {
+        label: "View on GitHub",
+        href: "https://github.com/kedacasey-glitch/number-guesser-java",
+      },
       {
         label: "Download Java Project",
         href: "/downloads/number-guesser-java.zip",
