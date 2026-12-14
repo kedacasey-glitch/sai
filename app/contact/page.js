@@ -1,8 +1,7 @@
-
 "use client";
 
 import { useState } from "react";
-
+import SocialLink from "../../components/SocialLink";
 export default function Contact() {
   const [formData, setFormData] = useState({
     name: "",
