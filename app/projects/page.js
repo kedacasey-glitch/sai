@@ -1,8 +1,7 @@
-
 "use client";
 
 import { useMemo, useState } from "react";
-
+import SectionHeading from "../../components/SectionHeading";
 const projects = [
   {
     title: "MaroonBeat Music Website",
