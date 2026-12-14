@@ -70,4 +70,20 @@ To run this project locally:
 ## Deployment
 
 This portfolio is deployed using Vercel.
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/homepage.png)
+
+### About Page
+![About Page](screenshots/about.png)
+
+### Projects Page
+![Projects Page](screenshots/projects.png)
+
+### Skills and Resume Page
+![Skills Page](screenshots/skills.png)
+
+### Contact Page
+![Contact Page](screenshots/contact.png)
 
