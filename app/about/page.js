@@ -1,16 +1,8 @@
-
+import skillGroups from "../../data/skills";
 import InfoCard from "../../components/InfoCard";
 import SectionHeading from "../../components/SectionHeading";
 
-const skills = [
-  "HTML",
-  "CSS",
-  "JavaScript",
-  "React",
-  "Next.js",
-  "Tailwind CSS",
-  "Java",
-];
+const skills = skillGroups.flatMap((group) => group.skills);
 
 export default function About() {
   return (
@@ -30,11 +22,10 @@ export default function About() {
       </section>
 
       <section className="mt-8 grid gap-6 md:grid-cols-2">
-        <InfoCard
-          title="Education"
-          description="Currently pursuing studies in Information Technology, developing knowledge in programming, web development, and computer systems."
-        />
-
+      <InfoCard
+       title="Education"
+       description="Bachelor of Science in Information Technology (BSIT) at Holy Cross College of Davao, Sta. Ana Ave., Davao City (2025–2027)."
+       />
         <InfoCard
           title="Career Goals"
           description="My goal is to become a skilled developer, gain practical experience, and build useful, user-friendly digital solutions while continuously learning new technologies."
