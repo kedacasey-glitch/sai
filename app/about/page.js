@@ -1,4 +1,4 @@
-
+import InfoCard from "../../components/InfoCard";
 const skills = [
   "HTML",
   "CSS",
@@ -27,31 +27,17 @@ export default function About() {
         </p>
       </section>
 
-      <section className="mt-8 grid gap-6 md:grid-cols-2">
-        <article className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
-          <h2 className="text-2xl font-bold text-slate-900">
-            Education
-          </h2>
+     <section className="mt-8 grid gap-6 md:grid-cols-2">
+  <InfoCard
+    title="Education"
+    description="Currently pursuing studies in Information Technology, developing knowledge in programming, web development, and computer systems."
+  />
 
-          <p className="mt-4 leading-7 text-slate-600">
-            Currently pursuing studies in Information Technology,
-            developing knowledge in programming, web development,
-            and computer systems.
-          </p>
-        </article>
-
-        <article className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
-          <h2 className="text-2xl font-bold text-slate-900">
-            Career Goals
-          </h2>
-
-          <p className="mt-4 leading-7 text-slate-600">
-            My goal is to become a skilled developer, gain practical
-            experience, and build useful, user-friendly digital
-            solutions while continuously learning new technologies.
-          </p>
-        </article>
-      </section>
+  <InfoCard
+    title="Career Goals"
+    description="My goal is to become a skilled developer, gain practical experience, and build useful, user-friendly digital solutions while continuously learning new technologies."
+  />
+</section>
 
       <section className="mt-8 rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
         <h2 className="text-2xl font-bold text-slate-900">
