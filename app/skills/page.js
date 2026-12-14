@@ -16,8 +16,8 @@ const skillGroups = [
 
 function SkillCard({ category, skills }) {
   return (
-    <article className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-      <h2 className="text-xl font-bold text-slate-900">
+    <article className="rounded-2xl border border-[#ead8d9] bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-[#7f1d2d]/10">
+      <h2 className="text-xl font-bold text-[#7f1d2d]">
         {category}
       </h2>
 
@@ -25,7 +25,7 @@ function SkillCard({ category, skills }) {
         {skills.map((skill) => (
           <span
             key={skill}
-            className="rounded-full bg-emerald-50 px-4 py-2 text-sm font-medium text-emerald-900"
+            className="rounded-full border border-[#ead8d9] bg-[#f3e4e6] px-4 py-2 text-sm font-semibold text-[#7f1d2d]"
           >
             {skill}
           </span>
@@ -38,15 +38,15 @@ function SkillCard({ category, skills }) {
 export default function Skills() {
   return (
     <main className="mx-auto max-w-7xl px-6 py-12">
-      <p className="font-semibold text-emerald-800">
+      <p className="font-semibold uppercase tracking-widest text-[#a83246]">
         What I Can Do
       </p>
 
-      <h1 className="mt-2 text-4xl font-bold text-slate-900">
+      <h1 className="mt-2 text-4xl font-extrabold text-[#7f1d2d]">
         Skills & Resume
       </h1>
 
-      <p className="mt-4 max-w-2xl leading-7 text-slate-600">
+      <p className="mt-4 max-w-2xl leading-7 text-[#6b625f]">
         These are the technologies and programming skills I have
         been learning and practicing through my projects.
       </p>
@@ -61,12 +61,12 @@ export default function Skills() {
         ))}
       </div>
 
-      <section className="mt-10 rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
-        <h2 className="text-2xl font-bold text-slate-900">
+      <section className="mt-10 rounded-3xl border border-[#ead8d9] bg-white p-8 shadow-sm">
+        <h2 className="text-2xl font-bold text-[#7f1d2d]">
           My Resume
         </h2>
 
-        <p className="mt-3 leading-7 text-slate-600">
+        <p className="mt-3 leading-7 text-[#6b625f]">
           You can view or download my resume to learn more about
           my background and qualifications.
         </p>
@@ -76,7 +76,7 @@ export default function Skills() {
             href="/res.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-lg border border-emerald-800 px-6 py-3 font-semibold text-emerald-800 transition hover:bg-emerald-50"
+            className="rounded-xl border border-[#7f1d2d] px-6 py-3 font-semibold text-[#7f1d2d] transition hover:bg-[#f3e4e6]"
           >
             View Resume
           </a>
@@ -84,7 +84,7 @@ export default function Skills() {
           <a
             href="/res.pdf"
             download="Resume_Isaiah_Joice_V_Balanza.pdf"
-            className="rounded-lg bg-emerald-800 px-6 py-3 font-semibold text-white transition hover:bg-emerald-900"
+            className="rounded-xl bg-[#7f1d2d] px-6 py-3 font-semibold text-white transition hover:-translate-y-1 hover:bg-[#a83246]"
           >
             Download Resume
           </a>
