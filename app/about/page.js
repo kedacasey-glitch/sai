@@ -1,4 +1,5 @@
 import InfoCard from "../../components/InfoCard";
+import SectionHeading from "../../components/SectionHeading";
 const skills = [
   "HTML",
   "CSS",
@@ -13,11 +14,10 @@ export default function About() {
   return (
     <main className="mx-auto max-w-7xl px-6 py-12">
       <section className="rounded-2xl border border-slate-200 bg-white px-6 py-10 shadow-sm sm:px-10">
-        <p className="font-semibold text-emerald-800">Get to know me</p>
-
-        <h1 className="mt-2 text-4xl font-bold text-slate-900">
-          About Me
-        </h1>
+        <SectionHeading
+  eyebrow="Get to know me"
+  title="About Me"
+/>
 
         <p className="mt-6 max-w-4xl text-lg leading-8 text-slate-600">
           Hi, I'm Isaiah Joice V. Balanza, an Information Technology
