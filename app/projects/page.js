@@ -115,18 +115,11 @@ export default function Projects() {
 
   return (
     <main className="mx-auto max-w-7xl px-6 py-12">
-      <div className="mb-8">
-        <p className="font-semibold text-emerald-800">My Work</p>
-
-        <h1 className="mt-2 text-4xl font-bold text-slate-900">
-          My Projects
-        </h1>
-
-        <p className="mt-4 max-w-2xl leading-7 text-slate-600">
-          Here are some of the projects I have created while
-          learning programming and web development.
-        </p>
-      </div>
+     <SectionHeading
+  eyebrow="My Work"
+  title="My Projects"
+  description="Here are some of the projects I have created while learning programming and web development."
+/>
 
       <div className="mb-6 flex flex-wrap gap-3" aria-label="Filter projects">
         {categories.map((category) => (
