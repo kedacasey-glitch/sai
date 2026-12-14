@@ -1,7 +1,9 @@
+
 "use client";
 
 import { useMemo, useState } from "react";
 import SectionHeading from "../../components/SectionHeading";
+
 const projects = [
   {
     title: "MaroonBeat Music Website",
@@ -54,21 +56,21 @@ const categories = ["All", "Web Development", "Programming"];
 
 function ProjectCard({ project }) {
   return (
-    <article className="flex h-full flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:shadow-md">
-      <span className="w-fit rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-800">
+    <article className="flex h-full flex-col rounded-2xl border border-[#ead8d9] bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-lg hover:shadow-[#7f1d2d]/10">
+      <span className="w-fit rounded-full bg-[#f3e4e6] px-3 py-1 text-xs font-semibold text-[#7f1d2d]">
         {project.category}
       </span>
 
-      <h2 className="mt-4 text-xl font-bold text-slate-900">
+      <h2 className="mt-4 text-xl font-bold text-[#7f1d2d]">
         {project.title}
       </h2>
 
-      <p className="mt-3 flex-1 leading-7 text-slate-600">
+      <p className="mt-3 flex-1 leading-7 text-[#6b625f]">
         {project.description}
       </p>
 
       <div className="mt-5">
-        <h3 className="text-sm font-semibold text-slate-700">
+        <h3 className="text-sm font-semibold text-[#292524]">
           Technologies Used
         </h3>
 
@@ -76,7 +78,7 @@ function ProjectCard({ project }) {
           {project.technologies.map((technology) => (
             <span
               key={technology}
-              className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-900"
+              className="rounded-full border border-[#ead8d9] bg-[#faf7f2] px-3 py-1 text-xs font-medium text-[#7f1d2d]"
             >
               {technology}
             </span>
@@ -90,7 +92,7 @@ function ProjectCard({ project }) {
             key={link.label}
             href={link.href}
             download={link.download || undefined}
-            className="font-semibold text-emerald-800 underline underline-offset-4 hover:text-emerald-950"
+            className="font-semibold text-[#8b2638] underline underline-offset-4 transition hover:text-[#a83246]"
           >
             {link.label} →
           </a>
@@ -115,13 +117,13 @@ export default function Projects() {
 
   return (
     <main className="mx-auto max-w-7xl px-6 py-12">
-     <SectionHeading
-  eyebrow="My Work"
-  title="My Projects"
-  description="Here are some of the projects I have created while learning programming and web development."
-/>
+      <SectionHeading
+        eyebrow="My Work"
+        title="My Projects"
+        description="Here are some of the projects I have created while learning programming and web development."
+      />
 
-      <div className="mb-6 flex flex-wrap gap-3" aria-label="Filter projects">
+      <div className="mb-6 mt-8 flex flex-wrap gap-3" aria-label="Filter projects">
         {categories.map((category) => (
           <button
             key={category}
@@ -130,8 +132,8 @@ export default function Projects() {
             aria-pressed={activeCategory === category}
             className={`rounded-full px-5 py-2 text-sm font-semibold transition ${
               activeCategory === category
-                ? "bg-emerald-800 text-white"
-                : "border border-slate-300 bg-white text-slate-700 hover:bg-emerald-50"
+                ? "bg-[#7f1d2d] text-white"
+                : "border border-[#d9b9bd] bg-white text-[#7f1d2d] hover:bg-[#f3e4e6]"
             }`}
           >
             {category}
@@ -139,7 +141,7 @@ export default function Projects() {
         ))}
       </div>
 
-      <p className="mb-5 text-sm text-slate-500" aria-live="polite">
+      <p className="mb-5 text-sm text-[#8b817e]" aria-live="polite">
         Showing {filteredProjects.length} project(s)
       </p>
 
