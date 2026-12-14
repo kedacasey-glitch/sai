@@ -3,6 +3,7 @@
 
 import { useMemo, useState } from "react";
 import SectionHeading from "../../components/SectionHeading";
+import projects from "../../data/projects";
 
 const projects = [
   {
