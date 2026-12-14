@@ -73,7 +73,7 @@ export default function Skills() {
 
         <div className="mt-6 flex flex-wrap gap-4">
           <a
-            href="/resume.pdf"
+            href="/res.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-lg border border-emerald-800 px-6 py-3 font-semibold text-emerald-800 transition hover:bg-emerald-50"
@@ -82,7 +82,7 @@ export default function Skills() {
           </a>
 
           <a
-            href="/resume.pdf"
+            href="/res.pdf"
             download="Resume_Isaiah_Joice_V_Balanza.pdf"
             className="rounded-lg bg-emerald-800 px-6 py-3 font-semibold text-white transition hover:bg-emerald-900"
           >
