@@ -58,8 +58,8 @@ export default function Contact() {
       message: "Your email application will open with your message prepared.",
     });
 
-    window.location.href =
-      `mailto:sai.dev@example.com?subject=${subject}&body=${body}`;
+  window.location.href =
+  `mailto:kedacasey@gmail.com?subject=${subject}&body=${body}`;
   }
 
   return (
@@ -160,13 +160,12 @@ export default function Contact() {
           </p>
 
           <div className="mt-6 space-y-4">
-            <a
-              href="mailto:sai.dev@example.com"
-              className="block text-emerald-800 hover:underline"
-            >
-              Email: sai.dev@example.com
-            </a>
-
+           <a
+  href="mailto:kedacasey@gmail.com"
+  className="block text-emerald-800 hover:underline"
+>
+  Email: kedacasey@gmail.com
+</a>
            <div className="block">
   <SocialLink
     label="GitHub Profile"
