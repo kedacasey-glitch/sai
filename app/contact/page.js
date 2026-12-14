@@ -167,14 +167,12 @@ export default function Contact() {
               Email: sai.dev@example.com
             </a>
 
-            <a
-              href="https://github.com/kedacasey-glitch"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block text-emerald-800 hover:underline"
-            >
-              GitHub Profile
-            </a>
+           <div className="block">
+  <SocialLink
+    label="GitHub Profile"
+    href="https://github.com/kedacasey-glitch"
+  />
+</div>
           </div>
         </section>
       </div>
